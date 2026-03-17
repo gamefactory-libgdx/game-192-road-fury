@@ -1,0 +1,57 @@
+{
+  "archetype": "top-down-racer",
+  "selection": {
+    "sprites/vehicle": {
+      "pack": "racing-pack",
+      "source": "kenney",
+      "path": "kenney/racing-pack",
+      "type": "vehicle",
+      "theme": [
+        "generic",
+        "racing"
+      ],
+      "png_count": 428
+    },
+    "sprites/tileset": {
+      "pack": "free-fields-tileset-pixel-art-for-tower-defense",
+      "source": "craftpix",
+      "path": "craftpix/tilesets/free-fields-tileset-pixel-art-for-tower-defense",
+      "type": "tileset",
+      "theme": [
+        "nature"
+      ],
+      "png_count": 166
+    },
+    "sprites/ui": {
+      "pack": "pixelfrog-pixel-adventure-ui",
+      "source": "itch",
+      "path": "itch/pixelfrog/Pixel-Adventure-1/Free/Menu",
+      "type": "ui",
+      "theme": [
+        "platformer",
+        "generic"
+      ],
+      "png_count": 63
+    },
+    "backgrounds/menu": {
+      "pack": "free-underwater-world-2d-game-objects",
+      "source": "craftpix",
+      "path": "craftpix/objects/free-underwater-world-2d-game-objects",
+      "type": "background",
+      "theme": [
+        "nature"
+      ],
+      "png_count": 30
+    },
+    "backgrounds/game": {
+      "pack": "free-scrolling-city-backgrounds-pixel-art",
+      "source": "craftpix",
+      "path": "craftpix/backgrounds/free-scrolling-city-backgrounds-pixel-art",
+      "type": "background",
+      "theme": [
+        "urban"
+      ],
+      "png_count": 80
+    }
+  }
+}
